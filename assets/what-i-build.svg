@@ -1,0 +1,47 @@
+<svg width="600" height="272" viewBox="0 0 600 272" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .card-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      fill: #F0F6FC;
+    }
+    .card-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      fill: #8B949E;
+    }
+  </style>
+
+  <!-- Tile 1: AI & ML Systems -->
+  <rect x="2" y="2" width="288" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+  <circle cx="28" cy="40" r="5.5" fill="#A371F7"/>
+  <circle cx="28" cy="40" r="10" stroke="#A371F7" stroke-opacity="0.32" stroke-width="1.5"/>
+  <text x="50" y="46" class="card-title">AI &amp; ML Systems</text>
+  <text x="20" y="82" class="card-sub">PyTorch, CUDA, TensorRT, NLP</text>
+  <text x="20" y="104" class="card-sub">End-to-end training &amp; inference</text>
+
+  <!-- Tile 2: Low-Latency Software -->
+  <rect x="310" y="2" width="288" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+  <circle cx="336" cy="40" r="5.5" fill="#58A6FF"/>
+  <circle cx="336" cy="40" r="10" stroke="#58A6FF" stroke-opacity="0.32" stroke-width="1.5"/>
+  <text x="358" y="46" class="card-title">Low-Latency Software</text>
+  <text x="328" y="82" class="card-sub">C/C++ real-time systems</text>
+  <text x="328" y="104" class="card-sub">High-throughput Python tooling</text>
+
+  <!-- Tile 3: Scalable Infrastructure -->
+  <rect x="2" y="144" width="288" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+  <circle cx="28" cy="182" r="5.5" fill="#58A6FF"/>
+  <circle cx="28" cy="182" r="10" stroke="#58A6FF" stroke-opacity="0.32" stroke-width="1.5"/>
+  <text x="50" y="188" class="card-title">Scalable Infrastructure</text>
+  <text x="20" y="224" class="card-sub">Docker, Kubernetes, AWS, Kafka</text>
+  <text x="20" y="246" class="card-sub">Cloud-native APIs &amp; edge stacks</text>
+
+  <!-- Tile 4: Applied Research -->
+  <rect x="310" y="144" width="288" height="126" rx="12" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+  <circle cx="336" cy="182" r="5.5" fill="#A371F7"/>
+  <circle cx="336" cy="182" r="10" stroke="#A371F7" stroke-opacity="0.32" stroke-width="1.5"/>
+  <text x="358" y="188" class="card-title">Applied Research</text>
+  <text x="328" y="224" class="card-sub">CLIP Retrieval, LSTM, MOXA</text>
+  <text x="328" y="246" class="card-sub">Multimodal vision &amp; sequences</text>
+</svg>
